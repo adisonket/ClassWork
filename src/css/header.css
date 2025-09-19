@@ -1,0 +1,49 @@
+ul {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    list-style: none;
+    padding: 12px 40px;
+    margin: 0;
+    background: linear-gradient(90deg, #6b11cb24 0%, #2575fc 100%);
+    backdrop-filter: blur(5px); 
+    -webkit-backdrop-filter: blur(5px);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 0 0 12px 12px; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.638); 
+    position: fixed;  
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000; 
+}
+
+  
+li {
+    margin: 0 20px;
+}
+
+ul li:first-child {
+    margin-right: auto;
+}
+
+.navlink {
+    color: white;
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.navlink.active {
+    color: #f85591;
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.navlink:hover {
+    color: #f85591;
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: translateY(-2px); 
+}
